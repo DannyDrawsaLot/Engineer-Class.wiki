@@ -19,7 +19,17 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 <details>
   <summary>Details</summary>
 
-| Sprite | Name  | Projectile  | Obtained |
+| Sprite | Name  | Projectile | Obtained |
 | ------- | --- | --- | --- |
-|  | Acorn Shooter | 283 | |
+| ![Acorn Shooter](https://user-images.githubusercontent.com/62594350/77413673-04ce5180-6dc0-11ea-8148-efee9b40e854.png) | Acorn Shooter | ![Acorn](https://user-images.githubusercontent.com/62594350/77413805-3d6e2b00-6dc0-11ea-8460-49950b3197b8.png) | Crafted from 15 Wood & 10 Acorns.|
+| ![Antlioncher](https://user-images.githubusercontent.com/62594350/77413861-5b3b9000-6dc0-11ea-9ae7-f22cc9931334.png) | Antlioncher | ![Sand_Block](https://user-images.githubusercontent.com/62594350/77414085-bd949080-6dc0-11ea-95dc-7852de4cfabd.png) | Crafted from 10 Antlion Mandibles. |
+</details>
+
+## Armors
+<details>
+  <summary>Details</summary>
+
+| Sprite | Name | Pieces | Head Effect | Chest Effect | Leg Effect | Set Bonus |
+| ------ | ---- | ------ | ----------- | ------------ | ---------- | --------- |
+| ![Martian armor](https://user-images.githubusercontent.com/62594350/77415221-714a5000-6dc2-11ea-8476-ed030c66386f.png) | Martian armor | Visor, Suit, Boots | 23 defense, -10% non-architectural damage, +15% architectural damage, +10% fire rate, +1 flexiblity. | 26 defense, -15% non-architectural damage, +15% architectural damage,+5% fire rate, +2 flexibility, and +15 projectile length |  21 defense, -10% non-architectural damage, +15% architectural damage, +10% fire rate, +1 flexibility. | Every 8 seconds your visor charges up, which has five levels of charge. Double tapping down will release an electronic shock wave all around you, which pierces infinitely, and deals 55, 75, 100, 120, or 150 damage depending on the level of charge, and +60 Intelligence. |
 </details>

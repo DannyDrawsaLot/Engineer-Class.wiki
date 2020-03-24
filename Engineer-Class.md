@@ -14,3 +14,12 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 **Projectile length**: How many tiles the projectile will travel.
 
 **Intelligence**: The resource used to place turrets. Intelligence cannot regenerate, and each turret requires 5 Intelligence. Taking down a turret will give the player back his 5 Intelligence. Armors give more intelligence.
+
+## Weapons
+<details>
+  <summary>Details</summary>
+
+| Sprite | Name  | Projectile  | Obtained |
+| ------- | --- | --- | --- |
+| ![Acorn Shooter]([Imgur](https://i.imgur.com/UqEEhT8.png)) | Acorn Shooter | 283 | |
+</details>

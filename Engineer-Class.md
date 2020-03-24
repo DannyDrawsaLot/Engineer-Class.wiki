@@ -21,5 +21,5 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 
 | Sprite | Name  | Projectile  | Obtained |
 | ------- | --- | --- | --- |
-| [Acorn Shooter](https://imgur.com/UqEEhT8) | Acorn Shooter | 283 | |
+|  | Acorn Shooter | 283 | |
 </details>

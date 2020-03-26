@@ -64,7 +64,8 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 
 | Sprite | Name  | Projectile | Obtained |
 | ------- | --- | --- | --- |
-| | Ore Spikes | | Crafted from 1 Bar. Makes 100 |
+| ![New Piskel (9) (1)](https://user-images.githubusercontent.com/62594350/77643737-2bc38980-6f60-11ea-8174-443a196947db.png)
+ | Ore Spikes | | Crafted from 1 Bar. Makes 100 |
 | ![New Piskel (15)](https://user-images.githubusercontent.com/62594350/77643269-5c56f380-6f5f-11ea-823a-382b32b4e791.png)| Triangulum Needles | | Crafted from 8 Constellation Fragments. |
 </details>
 

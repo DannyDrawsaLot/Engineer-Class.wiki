@@ -50,8 +50,7 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | | Sol's Shooting Stand | | Dropped by the Golem |
 | | Friendly Fire | | Dropped by Betsy |
 | ![Levitatron](https://user-images.githubusercontent.com/62594350/77643256-58c36c80-6f5f-11ea-83e8-9b6cceeffbc9.png) | Levitatron | | Crafted from 25 Martian Conduit Plating. |
-| ![image (56)](https://user-images.githubusercontent.com/62594350/77643315-6bd63c80-6f5f-11ea-8790-6809c823218b.png)
- | W.E.T.C. | | Dropped by the Martian Saucer. |
+| ![image (56)](https://user-images.githubusercontent.com/62594350/77643315-6bd63c80-6f5f-11ea-8790-6809c823218b.png) | W.E.T.C. | | Dropped by the Martian Saucer. |
 | ![image (39)](https://user-images.githubusercontent.com/62594350/77643280-611ba780-6f5f-11ea-8c43-1a52a440cb04.png)| Jack 'o' Lantarn | | Dropped by Pumpking. |
 | | Ornamental | | Dropped by Everscream. |
 | | Bubble Gun | | Dropped by Duke Fishron. |

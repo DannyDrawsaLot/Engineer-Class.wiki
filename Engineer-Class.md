@@ -31,6 +31,32 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | | Shark Storm | | Fished in the Ocean |
 | | Vile Spitter | | Crafted from 15 Demonite Bars & 12 Shadow Scales. |
 | | Bloody Emitter | | Crafted from 15 Crimtane Bars & 12 Tissue Samples. |
+| | Rich Mahogunny | | Crafted from 15 Jungle Spores & 30 Rich Mahogany. |
+| | Apiary | | Dropped by Queen Bee |
+| | Jormungundr | | Found in Locked Gold Chests in the Dungeon. |
+| | Hotshot | | Crafted from 15 Hellstone Bars. |
+| | Corrupted Calverin | | Crafted from 1 Vile Spitter, 1 Rich Mahogunny, 1 Jormungundr, and 1 Hotshot. |
+| | Bloody Bombardment | | Crafted from 1 Bloody Emitter, 1 Rich Mahogunny, 1 Jormungundr, and 1 Hotshot. | 
+| | Robot Unicorn | | Dropped by Hallowed Mimics |
+| | Visionary | | Crafted from 12 Souls of Sight and 10 Hallowed Bars. |
+| | Hallowed Howitzer | | Crafted from 15 Hallowed Bars. |
+| | Rhizome | | Dropped by Plantera. |
+| | Myceligun | | Found in the Mushroom Biome Chest. |
+| | True Corrupted Calverin | | Crafted from one Broken Protector Turret and One Corrupted Calverin. |
+| | True Bloody Bombardment | | Crafted from one Broken Protector Turret and One Bloody Bombardment. |
+| | True Hallowed Howitzer | | Crafted from one Broken Protector Turret and One Hallowed Howitzer. |
+| | Terra Turret | | The Terrablade of Turrets. |
+| | Carbonizator | | Bought from the Cyborg |
+| | Sol's Shooting Stand | | Dropped by the Golem |
+</details>
+
+### Traps
+<details>
+  <summary>Details</summary>
+
+| Sprite | Name  | Projectile | Obtained |
+| ------- | --- | --- | --- |
+| | Ore Spikes | | Crafted from 1 Bar. Makes 100 |
 </details>
 
 ### Explosives

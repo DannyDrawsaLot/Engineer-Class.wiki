@@ -48,6 +48,14 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | | Terra Turret | | The Terrablade of Turrets. |
 | | Carbonizator | | Bought from the Cyborg |
 | | Sol's Shooting Stand | | Dropped by the Golem |
+| | Friendly Fire | | Dropped by Betsy |
+| | Levitatron | | Crafted from 25 Martian Conduit Plating. |
+| | W.E.T.C. | | Dropped by the Martian Saucer. |
+| | Jack 'o' Lantarn | | Dropped by Pumpking. |
+| | Ornamental | | Dropped by Everscream. |
+| | Bubble Gun | | Dropped by Duke Fishron. |
+| | Sagittarius | | Crafted from 10 Constellation Fragments. |
+| | Lunar Construct | | Dropped by the Moon Lord. |
 </details>
 
 ### Traps
@@ -57,6 +65,7 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | Sprite | Name  | Projectile | Obtained |
 | ------- | --- | --- | --- |
 | | Ore Spikes | | Crafted from 1 Bar. Makes 100 |
+| | Triangulum Needles | | Crafted from 8 Constellation Fragments. |
 </details>
 
 ### Explosives
@@ -67,6 +76,7 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | ------- | --- | --- | --- |
 | | Corrupted Cannonade Case | | From Shadow Orbs |
 | | Bloody Bomb Bag | | From Crimson Hearts |
+| | Virgo's Satchel | | Crafted from 9 Constellation Fragments. |
 </details>
 </details>
 

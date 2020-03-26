@@ -95,3 +95,12 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | ![New Piskel (76)](https://user-images.githubusercontent.com/62594350/77513988-46213880-6e76-11ea-88e3-82d6b7009615.png) | Constellation armor | Helmet, Chestplate, Cyboots | 20 defense, -15% non-architectural damage, +20% architectural damage, +10% fire rate, +1 flexiblity, +3hp/sec | 36 defense, -15% non-architectural damage, +20% architectural damage,+10% fire rate, +2 flexibility, and +18 projectile length |  29 defense, -15% non-architectural damage, +20% architectural damage, +10% fire rate, +1 flexibility | Double tapping down will make 7 stars appear in random areas, which connect with light beams, which then block all projectiles and deals damage to enemies, +45 Intelligence. |
 
 </details>
+
+## Accessories
+<details>
+  <summary>Details</summary>
+
+| Sprite | Name | Obtained | Effects |
+| ------ | ---- | -------- | ------- |
+| | Hand Drill | Crafted from 10 Wire, and 15 Iron/Lead Bars. | +10% architectural damage |
+</details>

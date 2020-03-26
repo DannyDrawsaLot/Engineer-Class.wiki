@@ -28,25 +28,26 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 | ![Acorn Shooter](https://user-images.githubusercontent.com/62594350/77413673-04ce5180-6dc0-11ea-8148-efee9b40e854.png) | Acorn Shooter | ![Acorn](https://user-images.githubusercontent.com/62594350/77413805-3d6e2b00-6dc0-11ea-8460-49950b3197b8.png) | Crafted from 15 Wood & 10 Acorns.|
 | ![Antlioncher](https://user-images.githubusercontent.com/62594350/77413861-5b3b9000-6dc0-11ea-9ae7-f22cc9931334.png) | Antlioncher | ![Sand_Block](https://user-images.githubusercontent.com/62594350/77414085-bd949080-6dc0-11ea-95dc-7852de4cfabd.png) | Crafted from 10 Antlion Mandibles. |
 | | Snowball Launcher | | Found in Ice Chests |
-| | Shark Storm | | Fished in the Ocean |
+| ![Shark Storm](https://user-images.githubusercontent.com/62594350/77643022-ef435e00-6f5e-11ea-8a80-1f3922f02f09.png) | Shark Storm | | Fished in the Ocean |
 | | Vile Spitter | | Crafted from 15 Demonite Bars & 12 Shadow Scales. |
 | | Bloody Emitter | | Crafted from 15 Crimtane Bars & 12 Tissue Samples. |
-| | Rich Mahogunny | | Crafted from 15 Jungle Spores & 30 Rich Mahogany. |
-| | Apiary | | Dropped by Queen Bee |
-| | Jormungundr | | Found in Locked Gold Chests in the Dungeon. |
+| ![Rich Mahogunny](https://user-images.githubusercontent.com/62594350/77643145-20bc2980-6f5f-11ea-93b1-efdd988deb77.png)
+ | Rich Mahogunny | | Crafted from 15 Jungle Spores & 30 Rich Mahogany. |
+| ![Hive Tirret](https://user-images.githubusercontent.com/62594350/77643027-efdbf480-6f5e-11ea-965a-3ac629003d86.png) | Apiary | | Dropped by Queen Bee |
+| ![Jormungundr](https://user-images.githubusercontent.com/62594350/77643019-ed799a80-6f5e-11ea-81ba-2d1ec11ffecb.png) | Jormungundr | | Found in Locked Gold Chests in the Dungeon. |
 | | Hotshot | | Crafted from 15 Hellstone Bars. |
 | | Corrupted Calverin | | Crafted from 1 Vile Spitter, 1 Rich Mahogunny, 1 Jormungundr, and 1 Hotshot. |
 | | Bloody Bombardment | | Crafted from 1 Bloody Emitter, 1 Rich Mahogunny, 1 Jormungundr, and 1 Hotshot. | 
 | | Robot Unicorn | | Dropped by Hallowed Mimics |
-| | Visionary | | Crafted from 12 Souls of Sight and 10 Hallowed Bars. |
+| ![Visionary](https://user-images.githubusercontent.com/62594350/77643142-1ef26600-6f5f-11ea-8154-514de38d7726.png) | Visionary | | Crafted from 12 Souls of Sight and 10 Hallowed Bars. |
 | | Hallowed Howitzer | | Crafted from 15 Hallowed Bars. |
-| | Rhizome | | Dropped by Plantera. |
+| ![Bulblastinator](https://user-images.githubusercontent.com/62594350/77643138-1dc13900-6f5f-11ea-9d95-2208b498e3fd.png) | Rhizome | | Dropped by Plantera. |
 | | Myceligun | | Found in the Mushroom Biome Chest. |
 | | True Corrupted Calverin | | Crafted from one Broken Protector Turret and One Corrupted Calverin. |
 | | True Bloody Bombardment | | Crafted from one Broken Protector Turret and One Bloody Bombardment. |
 | | True Hallowed Howitzer | | Crafted from one Broken Protector Turret and One Hallowed Howitzer. |
 | | Terra Turret | | The Terrablade of Turrets. |
-| | Carbonizator | | Bought from the Cyborg |
+|  ![Walking Carbonizer Turret](https://user-images.githubusercontent.com/62594350/77643143-20239300-6f5f-11ea-8c88-0e4184910985.png)| Carbonizator | | Bought from the Cyborg |
 | | Sol's Shooting Stand | | Dropped by the Golem |
 | | Friendly Fire | | Dropped by Betsy |
 | | Levitatron | | Crafted from 25 Martian Conduit Plating. |

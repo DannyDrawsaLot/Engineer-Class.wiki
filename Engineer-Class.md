@@ -23,7 +23,7 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 <details>
   <summary>Details</summary>
 
-| Sprite | Name  | Shot | Obtained |
+| Sprite/Picture | Name  | Shot | Obtained |
 | ------- | --- | --- | --- |
 | ![Acorn Shooter](https://user-images.githubusercontent.com/62594350/77413673-04ce5180-6dc0-11ea-8148-efee9b40e854.png) | Acorn Shooter | ![Acorn](https://user-images.githubusercontent.com/62594350/77413805-3d6e2b00-6dc0-11ea-8460-49950b3197b8.png) | Crafted from 15 Wood & 10 Acorns.|
 | ![Antlioncher](https://user-images.githubusercontent.com/62594350/77413861-5b3b9000-6dc0-11ea-9ae7-f22cc9931334.png) | Antlioncher | ![Sand_Block](https://user-images.githubusercontent.com/62594350/77414085-bd949080-6dc0-11ea-95dc-7852de4cfabd.png) | Crafted from 10 Antlion Mandibles. |

@@ -75,8 +75,8 @@ Explosives are just dynamite, bombs, and the new bomb bags.
 
 | Sprite | Name  | Projectile | Obtained |
 | ------- | --- | --- | --- |
-| | Corrupted Cannonade Case | | From Shadow Orbs |
-| | Bloody Bomb Bag | | From Crimson Hearts |
+| ![Corrupted Cannonade Case](https://user-images.githubusercontent.com/62594350/77643785-4269e080-6f60-11ea-84c5-175cc8c6291a.png) | Corrupted Cannonade Case | | From Shadow Orbs |
+| ![Bloody Bomb Bag](https://user-images.githubusercontent.com/62594350/77643782-4138b380-6f60-11ea-97d0-562c0dcc5021.png) | Bloody Bomb Bag | | From Crimson Hearts |
 | | Virgo's Satchel | | Crafted from 9 Constellation Fragments. |
 </details>
 </details>
